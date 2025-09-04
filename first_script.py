@@ -1,3 +1,4 @@
+# firewall simulator
 import random
 
 def generate_random_ip():
@@ -27,8 +28,6 @@ def main():
 
 if __name__ == "__main__":
     main()
-
-
 
 
 
